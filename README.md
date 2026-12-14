@@ -12,3 +12,5 @@
 - What is GitHub?
 - What is a Repository?
 - What is a Commit?
+
+update lan thu 02 ok
